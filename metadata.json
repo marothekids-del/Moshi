@@ -1,0 +1,6 @@
+{
+  "name": "MOSHI",
+  "description": "Professional mobile Motion Graphics and Video Animation Studio (موشي)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

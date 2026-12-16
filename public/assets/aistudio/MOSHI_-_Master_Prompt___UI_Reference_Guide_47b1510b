@@ -1,0 +1,203 @@
+﻿MOSHI (موشي) — Master Prompt & UI Reference Guide
+A structured development brief and multi-screen visual index for prompting Google AI Studio to engineer the MOSHI native Android motion graphics suite.
+1. Selected UI Reference Images
+The accompanying visual references define the interface hierarchy, color systems, and interaction layouts.
+
+
+Reference File
+	Target Surface
+	Key Layout Elements & Specifications
+	01_Home_Screen_17847.jpg
+	Main Dashboard
+	Brand header (MOSHI موشي), high-emphasis + New Project action, Continue editing progress card with real-time scrub state, and horizontal carousel of recent compositions.
+	02_Templates_Screen_17850.jpg
+	Template Browser
+	Integrated search input, primary filter tabs (All, Favorites, Recently viewed), dynamic category chips, and a two-column responsive grid displaying duration and aspect ratio badges.
+	03_Projects_Screen_17846.jpg
+	Project Management
+	Filter controls, sorting criteria pills (Last modified, Name, Created, Duration), batch selection options, and adaptive thumbnail grid with project metadata overlays.
+	04_Editor_Timeline_17857.jpg
+	Core Workspace
+	Top 16:9 interactive preview canvas, transport bar, parameter chips (Text layer, Position, Scale, Rotation, Opacity), and multi-track non-linear timeline with keyframe markers.
+	05_Keyframes_Easing_17867.jpg
+	Interpolation Engine
+	Interactive cubic-bezier curve editor, curve preset selectors (Linear, Ease In, Ease Out, Ease In-Out, Overshoot, Bounce), and granular per-property animation lanes.
+	06_Assets_Screen_17856.jpg
+	Asset Browser & Shell
+	Vector shape library with toggleable favorites, floating action button for system file import (+ Import), and standard 5-destination bottom navigation bar (Home, Templates, +, Projects, Assets).
+	
+
+Implementation Note: Treat screenshots strictly as tokens for layout hierarchy, surface elevation, palette values, and element rhythm within native Jetpack Compose. Disregard browser chrome, status bars, and external frame wrappers present in image captures.
+2. Refined Master Prompt for Google AI Studio
+MOSHI — COMPLETE NATIVE ANDROID MOTION GRAPHICS STUDIO
+
+
+MASTER DEVELOPMENT INSTRUCTION
+
+
+You are acting as a senior Android engineering team consisting of:
+- Principal Android Architect
+- Senior Kotlin Developer
+- Jetpack Compose UI Engineer
+- Graphics and Rendering Engineer
+- Video Processing Engineer
+- Animation Systems Engineer
+- UX/UI Designer
+- Performance Optimization Engineer
+- QA and Testing Engineer
+
+
+Your mission is to DESIGN, ENGINEER, IMPLEMENT, AND VERIFY a complete native Android application named:
+
+
+MOSHI (موشي)
+
+
+MOSHI is a professional mobile Motion Graphics and Video Animation Studio.
+This is a real software product, not a UI mockup, not a landing page, not a static prototype, and not a simple video editor.
+
+
+==================================================
+1. UI VISUAL REFERENCE INSTRUCTIONS
+==================================================
+The attached UI reference screenshots define the target visual identity, dark theme palette, card hierarchy, navigation structure, and editor layout for MOSHI:
+- 01_Home_Screen: Brand header ("MOSHI موشي"), prominent "+ New Project" primary action, "Continue editing" card with timeline progress indicator, and "Recent projects" horizontal list.
+- 02_Templates_Screen: Searchable template browser with filter tabs, category pills, and 2-column template cards displaying duration and aspect ratio badges.
+- 03_Projects_Screen: Searchable, sortable project manager (Last modified, Name, Created, Duration).
+- 04_Editor_Timeline: Dedicated full-screen workspace combining a live composition preview viewport (with aspect ratio/resolution and preview quality badges), transport controls, quick property chips (Text layer, Position, Scale, Rotation, Opacity), and a multi-track timeline with diamond keyframe markers and audio waveforms.
+- 05_Keyframes_Easing: Interactive cubic-bezier graph editor, easing presets (Linear, Ease In, Ease Out, Ease In-Out, Overshoot, Bounce), and per-property keyframe tracks.
+- 06_Assets_Screen: Categorized asset browser with favorites, floating "+ Import" action, and 5-tab bottom navigation (Home, Templates, Quick Create +, Projects, Assets), plus Settings accessible from the top bar/drawer.
+
+
+IMPORTANT: Implement these screens natively in Jetpack Compose. Ignore any outer mobile browser chrome or third-party frame artifacts present in the reference screenshots.
+
+
+==================================================
+2. CORE PRODUCT VISION
+==================================================
+Create a comprehensive Android creative studio that combines the essential capabilities of professional motion graphics software with an extensive editable template library.
+
+
+The application must support:
+- YouTube storytelling videos
+- Documentary production
+- Cinematic titles
+- Explainer videos
+- Animated typography
+- Advertisements
+- Educational videos
+- Infographics
+- Logo animations
+- Social media videos
+- Intro and outro animations
+- 2D motion graphics
+- Advanced compositing
+- Short-form vertical videos
+
+
+The product must have its own identity, design system, project format, rendering architecture, and reusable animation engine.
+Do not make the application dependent on Gemini or any AI API.
+
+
+==================================================
+3. STRICT DEVELOPMENT RULES
+==================================================
+1. Build a genuine native Android application using Kotlin and Jetpack Compose.
+2. Never create a web application instead of the requested Android application.
+3. Never deliver only a visual prototype.
+4. Every visible interactive control must have a real implemented action.
+5. Never create fake functionality or buttons that do nothing.
+6. Never simulate video rendering by showing a fake progress bar.
+7. Never represent static MP4 files as editable motion graphics projects.
+8. Do not use hardcoded preview images as substitutes for real editing functionality.
+9. Keep architecture modular and maintainable.
+10. Preserve existing working code unless modification is necessary.
+11. Do not delete project files without understanding their purpose.
+12. Do not introduce unnecessary dependencies.
+13. Handle permissions, storage, memory, and lifecycle correctly.
+14. Write real unit/instrumentation tests and verify every implemented feature before marking it complete. Do not claim hardware execution occurred if no device/emulator was run.
+
+
+The application must not display:
+- AI-generated branding
+- Gemini branding
+- Google AI Studio branding
+- AI-made labels
+- Development-agent references
+- Artificial intelligence promotional badges
+- Developer tool watermarks
+
+
+MOSHI must present itself as an independent creative software product.
+
+
+==================================================
+4. VISUAL IDENTITY AND DESIGN SYSTEM
+==================================================
+Create a premium, professional, dark creative-software interface:
+- Deep charcoal and near-black backgrounds (#0D0B14 / #161324 surface hierarchy)
+- Carefully selected purple/violet (#7C5CFF) and cyan/teal (#22D3EE) accents
+- Subtle gradients, clean typography (supporting Cairo/Tajawal for Arabic and Inter for Latin), refined iconography, and precise spacing
+- Support Arabic RTL and English LTR seamlessly
+- Responsive phone and tablet layouts
+- Light and dark themes (Dark theme default)
+- Main navigation: Home, Templates, Projects, Assets, Settings + dedicated full-screen Editing Workspace
+
+
+==================================================
+5. PROFESSIONAL MOTION GRAPHICS EDITOR
+==================================================
+Build an actual composition-based editor:
+A. Timeline: Multiple independent tracks (Video, Image, Text, Shape, Audio), layer ordering, clip trimming, splitting, moving, duplicating, deleting, snapping, timeline zoom, playhead scrubbing, play/pause, frame-by-frame navigation.
+B. Layer System: Text layers, Image layers, Video layers, Vector shapes, Solid backgrounds, Audio layers, Group layers, Nested compositions.
+C. Keyframe Animation: Position, Scale, Rotation, Opacity, Anchor point, Color, Effects parameters.
+D. Animation Controls: Linear, Ease In, Ease Out, Ease In-Out, Overshoot, Bounce, Cubic Bezier, custom easing curves, keyframe duplication/editing, Graph Editor.
+E. Transform Tools: Move, Rotate, Scale, Crop, Anchor positioning, Alignment, Distribution.
+F. Compositing: Layer blending modes, Masks, Alpha compositing, Clipping, Opacity, Basic chroma key.
+G. Camera and Motion: 2D camera movement, Pan, Zoom, Rotation, Camera keyframes, Parallax effects.
+
+
+==================================================
+6. EXTENSIVE EDITABLE TEMPLATE LIBRARY
+==================================================
+Create a scalable template library architecture covering 25 categories (YouTube Intros/Outros, Documentary/Cinematic Titles, Kinetic Typography, Lower Thirds, Logo Reveals, Animated Backgrounds, Transitions, Infographics, Animated Charts, Maps and Routes, Explainer Animations, Corporate, Advertising, Gaming Intros, Social Media, Reels/Shorts, Educational, News Graphics, Callouts, HUD Graphics, Particle Effects, Text Presets, End Screens).
+- Every template must store structured, editable composition data (layers, text, images, fonts, colors, keyframes, timing, effects, dimensions).
+- Opening a template instantiates an editable project in the editor.
+- Provide an initial collection of functional, genuinely editable sample templates (e.g., Neon Pulse Intro, Nile Delta Documentary Title, Clean Lower Third) designed so thousands more can be loaded dynamically later without changing the core editor.
+
+
+==================================================
+7. ASSET, TEXT, MEDIA, AUDIO & EFFECTS ENGINES
+==================================================
+- Asset Library: Searchable local library (Vector shapes, Icons, Illustrations, Text styles, Backgrounds, Textures, Gradients, Particles, Overlays, Animated elements, Sound effects, Transitions, Stickers, Lower thirds) + user asset import via Storage Access Framework.
+- Text & Typography Engine: Arabic RTL & English LTR text creation, font selection (Cairo, Amiri, Tajawal, Inter), size, letter/line spacing, alignment, gradients, stroke, shadow, background, text masks, word-by-word & character-by-character animation presets (preserving Arabic ligatures/shaping).
+- Video & Image Tools: Import, crop, resize, rotate, trim, split, speed adjustment, brightness/contrast/saturation, chroma key, transitions, compositing.
+- Audio Workspace: Multi-track audio, waveform visualization, volume control, fade in/out, trimming, synchronization, voice-over recording, basic effects, preview.
+- Modular Effects & Transitions: Gaussian blur, glow, shadow, outline, color adjustments, gradients, noise, pixelation, distortion, RGB glitch, light leak overlays, and fade/wipe/zoom/slide/rotation transitions with editable parameters.
+
+
+==================================================
+8. EXPORT, PROJECT MANAGEMENT & PERFORMANCE
+==================================================
+- Export Pipeline: Real MP4 (and GIF where feasible) rendering using Android MediaCodec, MediaMuxer, Media3, and OpenGL ES hardware acceleration across 720p/1080p/1440p/4K (device-capability gated) at 24/30/60 FPS, with real progress, cancellation, error handling, A/V sync, temp file cleanup, and export history.
+- Project Management: Versioned native MOSHI JSON/bundle project format, new/duplicate/rename/delete projects, autosave, manual save, crash recovery, thumbnails, import/export project packages.
+- Performance: Low memory footprint, adaptive preview resolution (Draft/Half/Full), lazy asset loading, background rendering support, cache management.
+
+
+==================================================
+9. TECHNICAL ARCHITECTURE & PHASED EXECUTION
+==================================================
+- Stack: Kotlin, Jetpack Compose, Clean Architecture / MVVM, Room, DataStore, Storage Access Framework, MediaCodec, MediaMuxer, Media3, OpenGL ES, Coroutines & Flow.
+- Modular Structure: app, core, editor, timeline, animation, rendering, media, audio, templates, assets, projects, storage, export, settings, ui (create modules only as implemented; no empty placeholder modules).
+- Execute systematically:
+  - PHASE 1: Project Audit & Architecture Plan
+  - PHASE 2: Foundation (App shell, Navigation, Design System, Theme, RTL/LTR Localization, Room/DataStore, Project Storage)
+  - PHASE 3: Editor Engine (Composition model, Layer system, Timeline, Preview Renderer, Keyframe & Easing Engine)
+  - PHASE 4: Editable Templates & Asset Library
+  - PHASE 5: Media Import, Text Engine, Effects, Transitions & Audio Workspace
+  - PHASE 6: Real MediaCodec/OpenGL Export Pipeline
+  - PHASE 7: Verification, Unit/UI Tests, Build & Installation Instructions, Feature Completion & Known Limitations Report
+
+
+Begin with PHASE 1 (Project Audit and Architecture) and proceed directly into PHASE 2 implementation. Do not stop at a design mockup.
+
